@@ -1,0 +1,148 @@
+body {
+	font-family: "Clash Grotesk", sans-serif;
+	font-family: "Space Grotesk", sans-serif;
+	font-family: "Cabinet Grotesk", sans-serif;
+	font-family: "Chillax", sans-serif;
+	background: #000;
+	box-sizing: border-box;
+	padding: 32px 64px;
+	background-image: url("images/background_img/123Z_2101.w020.n001.946B.p15\ 1.png");
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	background-attachment: fixed;
+	margin: 0;
+}
+
+ul {
+	list-style-type: none;
+}
+
+img {
+	display: block;
+}
+
+a {
+	text-decoration: none;
+	color: #fff;
+}
+
+.nav-logo {
+	font-family: "Chillax", sans-serif;
+	font-weight: 500;
+	font-size: 24px;
+	color: #fff;
+	margin-right: 180px;
+}
+
+.nav-list {
+	display: flex;
+	flex-direction: row;
+	gap: 40px;
+	font-family: "Clash Grotesk", sans-serif;
+	font-weight: 400;
+	font-size: 18px;
+	color: #fff;
+}
+
+.nav-item-link:hover,
+.nav-item-link:focus {
+	color: rgb(72, 72, 159);
+}
+
+.nav-container {
+	display: flex;
+	align-items: center;
+}
+
+.span-text {
+	max-width: 669px;
+	font-family: "Clash Grotesk", sans-serif;
+	font-weight: 500;
+	font-size: 80px;
+	letter-spacing: 0.02em;
+	background: linear-gradient(90deg, #ff3bff 0%, #ecbfbf 38.02%, #5c24ff 75.83%, #d94fd5 100%);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+.main-title {
+	max-height: 183px;
+	text-align: center;
+	font-family: "Clash Grotesk", sans-serif;
+	font-weight: 500;
+	font-size: 80px;
+	letter-spacing: 0.02em;
+	color: #fff;
+	margin: 0;
+}
+
+.main-text {
+	font-family: "Cabinet Grotesk", sans-serif;
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 1.65;
+	letter-spacing: 0.04em;
+	color: #fff;
+	max-width: 723px;
+	padding-bottom: 32px;
+	padding-top: 27px;
+	margin: 0;
+}
+
+.btn-main1 {
+	font-family: "Space Grotesk", sans-serif;
+	font-weight: 400;
+	font-size: 20px;
+	text-align: center;
+	color: #fff;
+	border: 2px solid transparent;
+	background:
+		linear-gradient(black, black) padding-box,
+		linear-gradient(90deg, #ff3bff 0%, #ecbfbf 38.02%, #5c24ff 75.83%, #d94fd5 100%) border-box;
+	border-radius: 100px;
+	padding: 22px 32px;
+	width: 180px;
+	height: 70px;
+	background-color: #000;
+}
+
+.btn-main1:hover,
+.btn-main1:focus {
+	background:
+		linear-gradient(rgb(26, 10, 10), rgb(160, 128, 128)) padding-box,
+		linear-gradient(90deg, #ff3bff 0%, #ecbfbf 38.02%, #24edff 75.83%, #9dd94f 100%) border-box;
+	color: antiquewhite;
+}
+
+.btn-main2 {
+	font-weight: 400;
+	font-size: 20px;
+	text-align: center;
+	color: #fff;
+	border: 2px solid #fff;
+	border-radius: 100px;
+	padding: 22px 32px;
+	width: 180px;
+	height: 70px;
+	background-color: #000;
+}
+
+.btn-main2:hover,
+.btn-main2:focus {
+	color: #520a9a;
+	border-color: rgb(160, 128, 128);
+}
+
+.btn-container {
+	display: flex;
+	gap: 24px;
+}
+
+.main-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	justify-content: center;
+}
